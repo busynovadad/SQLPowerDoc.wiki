@@ -11,10 +11,12 @@ Guides & Documentation
 [[What's Documented|What's Documented]]
 
 SQL Power Doc collects exhaustive information about your SQL Server instances - more than any other documentation tool period. Here's the complete list.
-SQL Power Doc Requirements
+
+[[SQL Power Doc Requirements|SQL Power Doc Requirements]]
 
 Start here for a complete list of what's required to use SQL Power Doc
-How To Guide For PowerShell Beginners
+
+[[How To Guide For PowerShell Beginners|How To Guide For PowerShell Beginners]]
 
 If you've never touched Windows PowerShell before, or even if you have but you're a bit shaky on installing modules and running scripts, this is where you'll want to start. This guide provides a detailed walkthrough of everything you need to do to use SQL Power Doc.
 How To Perform A Windows Inventory
