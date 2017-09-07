@@ -8,7 +8,7 @@ SQL Power Doc is a collection of Windows PowerShell scripts and modules that dis
 
 Guides & Documentation
 
-What's Documented
+[[What's Documented|What's Documented]]
 
 SQL Power Doc collects exhaustive information about your SQL Server instances - more than any other documentation tool period. Here's the complete list.
 SQL Power Doc Requirements
