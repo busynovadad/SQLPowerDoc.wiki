@@ -12,7 +12,7 @@ Guides & Documentation
 
 SQL Power Doc collects exhaustive information about your SQL Server instances - more than any other documentation tool period. Here's the complete list.
 
-[[SQL Power Doc Requirements|SQL Power Doc Requirements]]
+[[SQL Power Doc Requirements|Requirements]]
 
 Start here for a complete list of what's required to use SQL Power Doc
 
