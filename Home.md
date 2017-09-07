@@ -19,7 +19,8 @@ Start here for a complete list of what's required to use SQL Power Doc
 [[How To Guide For PowerShell Beginners|How To Guide For PowerShell Beginners]]
 
 If you've never touched Windows PowerShell before, or even if you have but you're a bit shaky on installing modules and running scripts, this is where you'll want to start. This guide provides a detailed walkthrough of everything you need to do to use SQL Power Doc.
-How To Perform A Windows Inventory
+
+[[How To Perform A Windows Inventory|How To Perform A Windows Inventory]]
 
 SQL Power Doc isn't limited to just SQL Server - because it collects information about Windows it can also be used to perform an inventory of your entire Windows environment. This guide will show you how.
  
